@@ -1,0 +1,5 @@
+# Ignorar carpetas de dependencias
+node_modules/
+
+# Ignorar archivos de configuración local con contraseñas
+.env
